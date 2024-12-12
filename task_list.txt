@@ -1,0 +1,7 @@
+Task list for RCNN ENGINE project:
+- Make Alt+K shortcut to start/stop recording
+- Make app run in console on second monitor in order to check if it's recording (print message)
+- Make the script save the video and inputs files based on how many input files there are - check for input_files1, input_files2, ... inputs_filesN loop
+- Check if video frames count matches input frames count - maybe make final algorithm that summarizes inputs to limit it to fps count based on timestamp
+ 
+-> Start Recurrent CNN using these inputs!
