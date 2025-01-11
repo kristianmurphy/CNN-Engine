@@ -1,0 +1,11 @@
+# Ignore trained models (train yourself)
+# Ignore .pth files
+*.pth
+# Ignore .onnx files
+*.onnx
+# Ignore .trt files
+*.trt
+
+# Ignore training data (too big files,  dl elsewhere)
+# Ignore .mp4 files
+*.mp4

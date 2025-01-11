@@ -28,6 +28,7 @@ while cap.isOpened() and len(frames)<30:
     ret, frame = cap.read()
     if not ret:
         break
+    frame = cv2.resize(frame, (640, 360))  # Resize frame to (640, 360)
     frame = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)  # Convert to RGB
     frame = frame / 255.0
     frames.append(frame)
